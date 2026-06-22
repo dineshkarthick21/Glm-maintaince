@@ -1,0 +1,28 @@
+[
+	{
+		"name": "Copilot",
+		"vendor": "copilot",
+		"settings": {
+			"gpt-5.3-codex": {
+				"reasoningEffort": "xhigh"
+			}
+		}
+	},
+	{
+		"name": "GLM",
+		"vendor": "customendpoint",
+		"apiKey": "${input:chat.lm.secret.2c5479cb}",
+		"apiType": "chat-completions",
+		"models": [
+			{
+				"id": "glm-5.2",
+				"name": "GLM 5.2",
+				"url": "https://open.bigmodel.cn/api/paas/v4/",
+				"toolCalling": true,
+				"vision": true,
+				"maxInputTokens": 1000000,
+				"maxOutputTokens": 131072
+}
+		]
+	}
+]
